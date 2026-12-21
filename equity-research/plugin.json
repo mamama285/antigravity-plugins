@@ -1,0 +1,16 @@
+{
+  "name": "equity-research",
+  "displayName": "Equity Research",
+  "version": "1.0.1",
+  "description": "Institutional-grade equity research reports covering fundamentals, catalysts, bull/base/bear valuation scenarios, risks, technicals, options flow, and insider signals.",
+  "author": {
+    "name": "quant-sentiment-ai",
+    "url": "https://github.com/quant-sentiment-ai/claude-equity-research"
+  },
+  "repository": "https://github.com/quant-sentiment-ai/claude-equity-research",
+  "suggestedPrompts": [
+    "Run an equity research report on AAPL",
+    "Analyze NVDA with detailed technical and options context",
+    "Write a buy/hold/sell equity research note on MSFT"
+  ]
+}
